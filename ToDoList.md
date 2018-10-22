@@ -1,0 +1,2 @@
+- Check Google License for using Text to Voice
+- Check Adobe Audio technology to create voice from text
