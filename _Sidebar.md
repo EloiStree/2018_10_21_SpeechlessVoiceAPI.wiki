@@ -1,6 +1,6 @@
 - [Pitch](Pitch)
 - [Preview](Preview)
-- [Why to buy](WhatToBuy)
+- [What to buy](WhatToBuy)
 ------------------------
 - [Wiki](https://github.com/SpeechlessVoice/SpeechlessVoiceAPI/wiki)
 - [Code](Code)
