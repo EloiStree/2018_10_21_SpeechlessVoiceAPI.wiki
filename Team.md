@@ -1,7 +1,9 @@
 
 ![Work in progress](https://media.screwfix.com/is/image//ae235?src=ae235/26146_P&$prodImageMedium$)
 ---------------
-## ELoi Strée
+## Eloi Strée
+Unity Developer / New-tech Innovator      
 [Linked-in](https://www.linkedin.com/in/eloistree/)
 ## Junior
-[Linked-in]()
+Junior Developer / Web developer      
+~~[Linked-in](#)~~
