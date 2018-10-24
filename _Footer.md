@@ -1,0 +1,2 @@
+To support or will to keep this project [Beerware License](https://youtu.be/BKnWokh8jko) &  base on [Knowledge Economic](https://youtu.be/Uh6I4ygf9Yk)        
+Feel free to support our work on [Patreon.com/speechlessvoice](http://patreon.com/speechlessvoice).
