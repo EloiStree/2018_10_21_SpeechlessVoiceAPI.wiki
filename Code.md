@@ -2,17 +2,20 @@
 [Master Read Me](https://github.com/SpeechlessVoice/SpeechlessVoiceAPI)
 
 # Speechless Voice
-# Released 
+## Released 
 [Go to released code]()
-# Development
+## Development
 [Go to in development code](https://github.com/SpeechlessVoice/SpeechlessVoiceAPI/tree/development)
-# Hack Borgenhout 2018
+## Hack Borgenhout 2018
 [Go to original hackathon code](https://github.com/SpeechlessVoice/SpeechlessVoiceAPI/tree/HackathonBorgerhout)
 
-
+---------------------
 # Tap With Us
 ## Official API
 [Go to Official Tap API](https://github.com/TapWithUs/tap-unity-plugin)
 
 ## None Native API (Eloi Standard)
 [Go to Tap Eloi Standard](https://gitlab.com/eloistree/2018_10_18_TapWithUsAPI)
+-------------------
+# Community creation
+None for the moment
