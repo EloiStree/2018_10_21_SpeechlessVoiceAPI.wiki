@@ -6,9 +6,6 @@ Welcome to Speechless Voice wiki.
 
 The tool we are desining here will help you to trigger sounds with the help of your fingers in aim to communicate.
 
-If you want to know more about our product:    
-[Download & Use](Download) -   [Pitch](Pitch)- [Album](https://photos.app.goo.gl/yuBLUL3R9Ket44e88) - [Milestone](Milestones) - [Talk To Us](https://speechlessvoice.page.link/talkwithus)- [Support us](https://speechlessvoice.page.link/subscribe)
-
 
 ## What can you expect of this tool for the moment ?
 - The ability to launch usefull audio
