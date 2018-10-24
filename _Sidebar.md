@@ -26,3 +26,4 @@
 ## Research
 - How to generate voice ?
   - [Adobe Audio](CreateVoice_AdobeAudio)
+  - [Market Check](CreateVoice_MarketCheck)
