@@ -21,3 +21,8 @@
 ----------------------
 - [Talk To Us](https://speechlessvoice.page.link/talkwithus)
 - [Support us](https://speechlessvoice.page.link/subscribe)
+
+----------------------
+## Research
+- How to generate voice ?
+  - [Adobe Audio](CreateVoice_AdobeAudio)
