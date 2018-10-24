@@ -4,13 +4,14 @@
 - [Code](https://github.com/SpeechlessVoice/SpeechlessVoiceAPI)
 - [Suggestion](https://speechlessvoice.page.link/suggestion) / [Bug](https://speechlessvoice.page.link/issue)
 ---------------------------
+- [Application](Application)
 - [Download](Download)
 
 ----------------------
-- [Team](Team)
-- [Credit](Credit)
 - [Album](Album)
 - [Milestone](Milestones)
+- [Team](Team)
+- [Credit](Credit)
 
 ----------------------
 - [Talk To Us](https://speechlessvoice.page.link/talkwithus)
