@@ -7,6 +7,8 @@
 - [Download](Download)
 
 ----------------------
+- [Team](Team)
+- [Credit](Credit)
 - [Album](Album)
 - [Milestone](Milestones)
 
