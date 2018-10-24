@@ -16,6 +16,7 @@
 - [Milestone](Milestones)
 - [Team](Team)
 - [Credit](Credit)
+- [Partner](Partner)
 
 ----------------------
 - [Talk To Us](https://speechlessvoice.page.link/talkwithus)
