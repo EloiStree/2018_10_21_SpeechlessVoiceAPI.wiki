@@ -1,7 +1,7 @@
 - [Pitch](Pitch)
 ------------------------
 - [Wiki](https://github.com/SpeechlessVoice/SpeechlessVoiceAPI/wiki)
-- [Code](https://github.com/SpeechlessVoice/SpeechlessVoiceAPI)
+- [Code](Code)
 - [Suggestion](https://speechlessvoice.page.link/suggestion) / [Bug](https://speechlessvoice.page.link/issue)
 ---------------------------
 - [Application](Application)
