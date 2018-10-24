@@ -14,7 +14,7 @@
 ## Official API
 [Go to Official Tap API](https://github.com/TapWithUs/tap-unity-plugin)
 
-## None Native API (Eloi Standard)     
+## Eloi None Native Standard Tool
 [Go to Tap Eloi Standard](https://gitlab.com/eloistree/2018_10_18_TapWithUsAPI)
 -------------------
 # Community creation
