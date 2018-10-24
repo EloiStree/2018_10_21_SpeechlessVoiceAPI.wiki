@@ -1,5 +1,5 @@
 - [Pitch](Pitch)
-- [Screenshot](https://photos.app.goo.gl/8VeMRyEseP8famCc6)
+- [Screenshot](Screenshot)
 ------------------------
 - [Wiki](https://github.com/SpeechlessVoice/SpeechlessVoiceAPI/wiki)
 - [Code](Code)
