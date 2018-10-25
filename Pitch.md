@@ -7,7 +7,7 @@
 **Call to action:**         
 - Looking for a speechless unity developer that require the application
 - Looking for a speechless founder that want to take the project far
-- Looking for a audio geek to generate sound pack
+- Looking for a audio geek to generate sounds pack fitting community need
 - People that want to try the product on temporary speechless: dentist, hospital, urgency...
 
 **In four words:** Speechless, fingers, binding, voice      
