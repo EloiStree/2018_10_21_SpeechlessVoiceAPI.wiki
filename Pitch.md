@@ -1,6 +1,6 @@
 
 **What is it about:** Speechless Voice       
-**Customer Segment/target:** Speechless community & temporary speechless people      
+**Customer Segment:** Speechless community & temporary speechless people      
 **Pain you try to solve:** the frustration of not be able to speak with others      
 **Unique Selling Point:**  build a creative community and using a lean development      
 **Your Business Model:** monthly donation & sell of ready to use vocal pack      
