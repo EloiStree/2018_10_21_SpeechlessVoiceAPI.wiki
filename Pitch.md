@@ -1,5 +1,5 @@
 
-**What is your/company name & what is it about:** Speechless Voice       
+**What is it about:** Speechless Voice       
 **Customer Segment/target:** Speechless community & temporary speechless people      
 **Pain you try to solve:** the frustration of not be able to speak with others      
 **Unique Selling Point:**  build a creative community and using a lean development      
