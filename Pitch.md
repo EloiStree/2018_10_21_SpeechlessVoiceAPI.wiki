@@ -12,4 +12,4 @@
 
 **In four words:** Speechless, fingers, binding, voice      
 **In one sentence:**
-"Our team, Speechless Voice, is working on give a voice to help, people that don't have to solve their frustration to not be able to interact properly with their surrounding by your triggering voice with the move of some fingers"
+"Our team, Speechless Voice, is working on giving a voice to help, people that don't have to solve their frustration to not be able to interact properly with their surrounding by your triggering voice with the move of some fingers"
