@@ -27,3 +27,6 @@
 - How to generate voice ?
   - [Adobe Audio](CreateVoice_AdobeAudio)
   - [Market Check](CreateVoice_MarketCheck)
+- Hijack sound ?
+  - [Dicord](HijackSound_Discord)
+  - [Window](HijackSound_Window)
