@@ -3,3 +3,8 @@
 ---------------
 # HackBorgenhout Team
 ![Team Speechless HackBorgerhout](Archived/HackInBorgerhout/Picture/Team.JPG)
+
+- Ryad Djebbari
+- Ahmed Mehdi Kheder
+- Éloi Strée
+- Junior
