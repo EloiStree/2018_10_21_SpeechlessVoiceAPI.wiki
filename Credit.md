@@ -7,4 +7,4 @@
 - Ryad Djebbari
 - Ahmed Mehdi Kheder
 - Éloi Strée
-- Junior
+- Junior Fagard
