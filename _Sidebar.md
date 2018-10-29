@@ -22,6 +22,12 @@
 - [Talk To Us](https://speechlessvoice.page.link/talkwithus)
 - [Support us](https://speechlessvoice.page.link/subscribe)
 
+---------------------
+- **"Concurrency are always a ally"**
+  - [Google Translate](MarketCheck_GoogleTranslate)
+  - [Real-Time translator](MarketCheck_RealTimeTranslator)
+    -
+
 ----------------------
 ## Research
 - How to generate voice ?
