@@ -12,3 +12,13 @@ Trailer: [Youtube](https://youtu.be/HRe15nvJJ2A)
 
 ## Instant Translation
 Community Review: [Linus Tech Tips](https://youtu.be/TayZG3aFubs)
+
+
+
+# Good at
+- Translate simple line
+- Engage a small easy conversation
+
+# Bad at
+- [Pick up line ^^](https://youtu.be/TayZG3aFubs?t=340)
+
