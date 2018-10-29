@@ -18,7 +18,7 @@ Community Review: [Linus Tech Tips](https://youtu.be/TayZG3aFubs)
 # Good at
 - Translate simple line
 - Engage a small easy conversation
-
+- [Create weird situation](https://youtu.be/TayZG3aFubs?t=434)
 # Bad at
 - [Pick up line ^^](https://youtu.be/TayZG3aFubs?t=340)
 
