@@ -6,3 +6,11 @@
 Mashable: [Foreign to English](https://youtu.be/vhh_10YGxuE) - 
 
 ## Can we use it in every day life
+- Youtube: [In real Life](https://www.youtube.com/results?search_query=google+translate+real+life)
+### Review
+- [In Tokyo](https://youtu.be/r77Krsr077o)
+- []()
+
+### For fun
+- [Strange result](https://youtu.be/Rloqr1aZSzk)
+- [Translate Lyrics](https://youtu.be/62CbgOGoTwM)
