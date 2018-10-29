@@ -1,21 +1,21 @@
 ## Ili Translator
-Trailer: [Youtube](https://youtu.be/rIiGyn_HfcI)
+Trailer: [Youtube](https://youtu.be/rIiGyn_HfcI)      
 Community Review: [KahMeh KahZeh](https://youtu.be/x0zWip41zoY) - [Flying The Nest](https://youtu.be/v5ijhVLxOgc)
 
 
 
 ## LeTrans
-Trailer: [Youtube](https://youtu.be/uMYdUXEBia4)
+Trailer: [Youtube](https://youtu.be/uMYdUXEBia4)      
 
 ## Mesay
-Trailer: [Youtube](https://youtu.be/HRe15nvJJ2A)
+Trailer: [Youtube](https://youtu.be/HRe15nvJJ2A)      
 
 ## Instant Translation
-Community Review: [Linus Tech Tips](https://youtu.be/TayZG3aFubs)
+Community Review: [Linus Tech Tips](https://youtu.be/TayZG3aFubs)       
 
 ## Earbuds
-Trailer: [Youtube](https://www.youtube.com/watch?v=99Ch74bd5XU)
-Community review: [EBPMAN Tech Reviews](https://youtu.be/1iThpThoQnQ)
+Trailer: [Youtube](https://www.youtube.com/watch?v=99Ch74bd5XU)      
+Community review: [EBPMAN Tech Reviews](https://youtu.be/1iThpThoQnQ)       
 
 # Good at
 - Translate simple line
