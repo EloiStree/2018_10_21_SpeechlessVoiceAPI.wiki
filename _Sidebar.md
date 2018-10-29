@@ -23,7 +23,7 @@
 - [Support us](https://speechlessvoice.page.link/subscribe)
 
 ---------------------
-- **"Competition means we try"**
+- **"Others on the market"**
   - [Google Translate](MarketCheck_GoogleTranslate)
   - [Real-Time translator](MarketCheck_RealTimeTranslator)
    
