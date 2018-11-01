@@ -33,6 +33,7 @@
 - How to generate voice ?
   - [Adobe Audio](CreateVoice_AdobeAudio)
   - [Market Check](CreateVoice_MarketCheck)
+  - [Google Voice](CreateVoice_GoogleTranslate)
 - Hijack sound ?
   - [Dicord](HijackSound_Discord)
   - [Window](HijackSound_Window)
