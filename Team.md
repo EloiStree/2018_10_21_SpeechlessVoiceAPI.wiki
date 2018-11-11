@@ -7,3 +7,9 @@ Unity Developer / New-tech Innovator
 ## Junior
 Junior Developer / Web developer      
 ~~[Linked-in](#)~~
+
+## Djebbari Ryad 
+~~[Linked-in](#)~~
+
+## Ahmed Mehdi Kheder
+~~[Linked-in](#)~~
