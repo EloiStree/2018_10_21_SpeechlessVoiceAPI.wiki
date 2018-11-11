@@ -7,7 +7,7 @@ Junior Developer / Web developer
 ~~[Linked-in](#)~~
 
 ## Djebbari Ryad 
-Python Programmer/technician in Embedded Electronics     
+Python Programmer / technician in Embedded Electronics     
 ~~[Linked-in](#)~~
 
 ## Ahmed Mehdi Kheder
