@@ -18,7 +18,7 @@ The tool we are desining here will help you to trigger sounds with the help of y
 - or your creativity: [Do it yourself](WithYourHardware)
 
 ## Currently on the project
-- Unity Developer: Eloi
+- Unity Developer: Eloi Strée
 - Hack In Bourgerhout team
 - Startup weekend Oudja team
 
