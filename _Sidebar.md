@@ -37,3 +37,6 @@
 - Hijack sound ?
   - [Dicord](HijackSound_Discord)
   - [Window](HijackSound_Window)
+-------------------------
+## Community research
+[Youtube](Community_Youtube)
